@@ -10,7 +10,7 @@ This is a simple Single Page Application that uses OpenID Connect (OIDC) to auth
 
 ## Setup Instructions
 
-1. Clone this repo `git clone https://github.com/your-username/spa-oidc-auth.git`
+1. Clone this repo `git clone https://github.com/chennipb/spa-oidc-auth.git`
 2. Replace the `client_id` in `app.js` with your Google OAuth Client ID
 3. Run with Live Server or `http-server`
 
